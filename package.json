@@ -1,0 +1,23 @@
+{
+  "name": "tdd-assignment",
+  "version": "1.0.0",
+  "description": "JavaScript Test-Driven Development using Vitest",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jescatel607/tdd-assignment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jescatel607/tdd-assignment/issues"
+  },
+  "homepage": "https://github.com/jescatel607/tdd-assignment#readme",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
