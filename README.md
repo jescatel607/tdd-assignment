@@ -62,6 +62,30 @@ Purpose: Test whether a function correctly determines if a number is even or odd
 
 I learned how to test Boolean values using Vitest. I also learned how the remainder operator determines whether a number is even or odd and the difference between equality and strict equality in JavaScript.
 
+## Example 3: Temperature Conversion
+
+Files: temperature.js and temperature.test.js
+
+Purpose: Test whether a function correctly converts Celsius to Fahrenheit.
+
+### Test Results
+
+| Input (Celsius) | Expected Result | Actual Result | Status |
+| --------------- | --------------- | ------------- | ------ |
+| 0               | 32              | 32            | Passed |
+| 100             | 212             | 212           | Passed |
+| -40             | -40             | -40           | Passed |
+
+### TDD Process
+
+1. Red: I wrote three temperature conversion tests before creating the function. All three tests failed.
+2. Green: I created the function using the Celsius to Fahrenheit formula. All three tests passed.
+3. Refactor: I created descriptive constants to make the formula easier to understand. All three tests still passed.
+
+### What I Learned
+
+I learned how to test mathematical formulas using Vitest. I also learned the importance of testing different inputs, including positive numbers, negative numbers, and zero.
+
 ## Example 4: Restaurant Tip Calculator (Unique Test)
 
 Files: tipcalculator.js and tipcalculator.test.js
